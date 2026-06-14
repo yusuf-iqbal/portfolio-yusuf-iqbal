@@ -1,0 +1,6 @@
+{
+  "name": "Portofolio Yusuf Iqbal",
+  "description": "Website portofolio pribadi modern Yusuf Iqbal, mahasiswa Sistem Komputer semester 4. Dibuat dengan Node.js, Express.js, dan Vanilla HTML/CSS/JS.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

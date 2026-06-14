@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Yusuf Iqbal | Portofolio Sistem Komputer</title>
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Top Announcement Bar (DevOps Ready) -->
+  <div class="announcement-bar" id="announcement-bar">
+    <div class="announcement-content">
+      <span class="badge">DEVOPS READY</span>
+      <p>Aplikasi ini dikoordinasikan untuk deployment otomatis via Ubuntu Server, Nginx, & Systemd</p>
+    </div>
+  </div>
+
+  <!-- Header / Navigation -->
+  <header class="navbar-header" id="navbar">
+    <div class="nav-container">
+      <a href="#beranda" class="logo">
+        <div class="avatar-logo">YI</div>
+        <span class="logo-text">Yusuf Iqbal</span>
+      </a>
+      
+      <!-- Mobile Menu Button -->
+      <button class="mobile-toggle" aria-label="Menu navigasi" id="mobile-toggle-btn">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+
+      <!-- Nav Links -->
+      <nav class="nav-menu" id="nav-menu">
+        <ul>
+          <li><a href="#beranda" class="nav-link active">Beranda</a></li>
+          <li><a href="#tentang" class="nav-link">Tentang Saya</a></li>
+          <li><a href="#kontak" class="nav-link">Kontak</a></li>
+        </ul>
+        
+        <!-- Dark Mode Toggle -->
+        <button id="theme-toggle" class="theme-toggle-btn" aria-label="Ubah tema warna">
+          <!-- Moon Icon (Light Mode Active -> Switch to Dark) -->
+          <svg class="icon icon-moon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+          <!-- Sun Icon (Dark Mode Active -> Switch to Light) -->
+          <svg class="icon icon-sun" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/>
+          </svg>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Section 1: Beranda / Hero -->
+    <section id="beranda" class="section hero-section">
+      <div class="hero-bg-accent"></div>
+      <div class="container hero-container">
+        
+        <div class="hero-visual">
+          <div class="avatar-large">
+            <span class="avatar-text">YI</span>
+            <div class="pulse-ring"></div>
+            <div class="pulse-ring-two"></div>
+          </div>
+          <div class="status-pill">
+            <span class="status-dot"></span>
+            <span>Mahasiswa Sistem Komputer</span>
+          </div>
+        </div>
+
+        <div class="hero-content">
+          <div class="greeting-pre">Halo semuanya 👋 Saya</div>
+          <h1 class="hero-title">Yusuf Iqbal</h1>
+          <p class="hero-subtitle">
+            Mahasiswa <strong>Sistem Komputer (Semester 4)</strong> yang berdedikasi tinggi dengan minat besar dalam rekayasa perangkat lunak, otomatisasi infrastruktur cloud (DevOps), serta integrasi hardware cerdas.
+          </p>
+          
+          <div class="hero-tags">
+            <span class="code-span">&lt;system-computer&gt;</span>
+            <span class="code-span">&lt;devops-enthusiast&gt;</span>
+            <span class="code-span">&lt;sem-4&gt;</span>
+          </div>
+
+          <div class="hero-actions">
+            <a href="#tentang" class="btn btn-primary">
+              Eksplorasi Minat Saya
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+            <a href="#kontak" class="btn btn-outline">
+              Hubungi Kontak
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Section 2: Tentang Saya (Bento Grid) -->
+    <section id="tentang" class="section tentang-section">
+      <div class="container">
+        
+        <div class="section-header">
+          <span class="section-tag">INFORMASI DIRI</span>
+          <h2 class="section-title">Minat Belajar & Fokus Penelitian</h2>
+          <p class="section-subtitle">
+            Sebagai mahasiswa semester 4 jurusan Sistem Komputer, saya memfokuskan perjalanan akademik dan eksplorasi teknologi saya pada 5 pilar berikut:
+          </p>
+        </div>
+
+        <div class="grid-tentang">
+          
+          <!-- Bento Card 1: PC Enthusiast -->
+          <div class="bento-card highlighted" id="card-pc">
+            <div class="card-badge">UTAMA</div>
+            <div class="card-icon">
+              <!-- Inline PC/Monitor icon -->
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="12" x="2" y="3" rx="2"/><line x1="8" x2="16" y1="21" y2="21"/><line x1="12" x2="12" y1="17" y2="21"/></svg>
+            </div>
+            <h3 class="card-title">PC Enthusiast</h3>
+            <p class="card-desc">
+              Merancang, merakit, dan mengoptimalkan sistem komputer hardware berspesifikasi tinggi. Tertarik mendalam pada manajemen termal, optimasi kinerja komponen, serta riset hardware PC.
+            </p>
+            <div class="card-footer-tag text-accent">
+              <span>Hardware Assembly</span><span>•</span><span>Overclocking</span><span>•</span><span>Tuning</span>
+            </div>
+          </div>
+
+          <!-- Bento Card 2: Web Development -->
+          <div class="bento-card" id="card-web">
+            <div class="card-icon">
+              <!-- Inline Globe icon -->
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg>
+            </div>
+            <h3 class="card-title">Web Development <span class="badge-inline">Pemula</span></h3>
+            <p class="card-desc">
+              Membangun aplikasi web interaktif, responsif, dan ramah pengguna menggunakan basis HTML5, CSS modern, JavaScript murni, hingga integrasi backend tangguh dengan Express.js.
+            </p>
+            <div class="card-footer-tag">
+              <span>Clean Code</span><span>•</span><span>Express.js</span>
+            </div>
+          </div>
+
+          <!-- Bento Card 3: DevOps -->
+          <div class="bento-card" id="card-devops">
+            <div class="card-icon">
+              <!-- Inline Server icon -->
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="8" x="2" y="2" rx="2" ry="2"/><rect width="20" height="8" x="2" y="14" rx="2" ry="2"/><line x1="6" x2="6.01" y1="6" y2="6"/><line x1="6" x2="6.01" y1="18" y2="18"/><line x1="10" x2="10.01" y1="6" y2="6"/><line x1="10" x2="10.01" y1="18" y2="18"/></svg>
+            </div>
+            <h3 class="card-title">DevOps Deployment <span class="badge-inline">Pemula</span></h3>
+            <p class="card-desc">
+              Mempelajari otomatisasi server, konfigurasi Nginx reverse proxy, administrasi Linux (Ubuntu Server), pengelolaan port jaringan, penanganan server systemd, dan pipeline CI/CD untuk efisiensi rilis aplikasi.
+            </p>
+            <div class="card-footer-tag">
+              <span>Linux Shell</span><span>•</span><span>Nginx</span><span>•</span><span>Ubuntu</span>
+            </div>
+          </div>
+
+          <!-- Bento Card 4: Prompt Engineering -->
+          <div class="bento-card" id="card-prompt">
+            <div class="card-icon">
+              <!-- Inline Sparkles icon -->
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"/></svg>
+            </div>
+            <h3 class="card-title">Prompt Engineering <span class="badge-inline">Pemula</span></h3>
+            <p class="card-desc">
+              Mengeksplorasi optimasi dialog LLM (Large Language Models) demi efisiensi proses problem-solving, debugging kode otomatis, penyusunan rancangan skrip server, serta riset materi kuliah.
+            </p>
+            <div class="card-footer-tag">
+              <span>LLM Usage</span><span>•</span><span>AI Assistance</span>
+            </div>
+          </div>
+
+          <!-- Bento Card 5: Teknologi Komputer -->
+          <div class="bento-card" id="card-computer">
+            <div class="card-icon">
+              <!-- Inline Cpu icon -->
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="16" height="16" x="4" y="4" rx="2"/><rect width="6" height="6" x="9" y="9" rx="1"/><path d="M9 1v3"/><path d="M15 1v3"/><path d="M9 20v3"/><path d="M15 20v3"/><path d="M20 9h3"/><path d="M20 15h3"/><path d="M1 9h3"/><path d="M1 15h3"/></svg>
+            </div>
+            <h3 class="card-title">Teknologi Komputer <span class="badge-inline">Pemula</span></h3>
+            <p class="card-desc">
+              Mempelajari arsitektur mikroprosesor, pemrograman bahasa C/C++ pada mikrokontroler (Arduino/ESP32), teori jaringan komputer, dan rancangan sistem tertanam (Embedded Systems).
+            </p>
+            <div class="card-footer-tag">
+              <span>Embedded Systems</span><span>•</span><span>Microcontroller</span>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Academic & DevOps Mini Stats Widget (Clean metadata, no counters!) -->
+        <div class="academic-info-strip">
+          <div class="strip-item">
+            <span class="strip-label">Universitas / Jurusan</span>
+            <span class="strip-val">Sistem Komputer</span>
+          </div>
+          <div class="strip-item divider"></div>
+          <div class="strip-item">
+            <span class="strip-label">Tahun Akademik</span>
+            <span class="strip-val">Semester 4 (Aktif)</span>
+          </div>
+          <div class="strip-item divider"></div>
+          <div class="strip-item">
+            <span class="strip-label">Target Karir DevOps</span>
+            <span class="strip-val">System Administrator & Cloud Engineer</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Section 3: Kontak & Connect -->
+    <section id="kontak" class="section kontak-section">
+      <div class="container">
+        
+        <div class="section-header">
+          <span class="section-tag">KONTAK PEMBANGUN</span>
+          <h2 class="section-title">Hubungi Saya</h2>
+          <p class="section-subtitle">
+            Terbuka untuk diskusi kolaborasi tugas kuliah, konfigurasi repositori DevOps, ataupun sekadar berkenalan dan membangun networking di bidang teknologi komputer.
+          </p>
+        </div>
+
+        <div class="kontak-layout">
+          
+          <!-- Contact Detail Info -->
+          <div class="kontak-info">
+            <div class="info-card">
+              <h3>Mari Berdiskusi & Berkolaborasi!</h3>
+              <p>Anda dapat menjangkau saya secara langsung melalui media berikut atau mengirim pesan pada formulir terlampir.</p>
+              
+              <div class="info-items">
+                <!-- Email Item -->
+                <a href="mailto:yusufiqbal.id@gmail.com" class="info-item">
+                  <div class="info-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                  </div>
+                  <div class="info-details">
+                    <span class="info-label">E-Mail Resmi</span>
+                    <span class="info-value">yusufiqbal.id@gmail.com</span>
+                  </div>
+                </a>
+
+                <!-- Github Item -->
+                <a href="https://github.com/yusuf-iqbal" target="_blank" rel="noopener noreferrer" class="info-item">
+                  <div class="info-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.303 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+                  </div>
+                  <div class="info-details">
+                    <span class="info-label">GitHub Repositori</span>
+                    <span class="info-value">github.com/yusuf-iqbal</span>
+                  </div>
+                </a>
+              </div>
+
+              <!-- Extra DevOps deployment info card -->
+              <div class="devops-tip-card">
+                <div class="tip-icon">💾</div>
+                <div>
+                  <h4>Status Node.js / Ubuntu</h4>
+                  <pre class="console-box"># Status: Active
+# Port: 3000
+# Environment: Linux (DevOps Tasks)</pre>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Simple Interactive Message Simulation Form -->
+          <div class="kontak-form-container">
+            <form id="contact-form" class="contact-form">
+              <div class="form-title">Kirim Pesan Langsung</div>
+              
+              <div class="form-group">
+                <label for="form-name">Nama Anda</label>
+                <input type="text" id="form-name" placeholder="Masukkan nama..." required>
+              </div>
+
+              <div class="form-group">
+                <label for="form-email">E-mail</label>
+                <input type="email" id="form-email" placeholder="nama@email.com" required>
+              </div>
+
+              <div class="form-group">
+                <label for="form-message">Pesan Anda</label>
+                <textarea id="form-message" rows="4" placeholder="Ketik pesan kuliah, saran, atau kolaborasi..." required></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-block" id="form-submit-btn">
+                <span>Kirim Pesan</span>
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" x2="11" y1="2" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+              </button>
+
+              <!-- Live Toast Feedbacks (Controlled by script.js) -->
+              <div class="form-status" id="form-status"></div>
+            </form>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer-element">
+    <div class="container footer-container">
+      <div class="footer-left">
+        <a href="#beranda" class="footer-logo">
+          <div class="avatar-logo-sm">YI</div>
+          <span>Yusuf Iqbal</span>
+        </a>
+        <p>Mahasiswa Jurusan Sistem Komputer • Semester 4 • Fokus DevOps & Software Development</p>
+      </div>
+      <div class="footer-right">
+        <p class="copyright">&copy; 2026 Yusuf Iqbal. All Rights Reserved.</p>
+        <p class="devops-foot-tag">Deployed via Node.js local environment (Port 3000)</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
